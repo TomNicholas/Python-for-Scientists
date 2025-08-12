@@ -149,7 +149,7 @@ Originally created for documenting the python language itself.
 * [PlasmaPy](http://docs.plasmapy.org/en/stable/) - Various tools for plasma physics.
 * [ProDy](http://prody.csb.pitt.edu/) - Package for protein structural dynamics analysis.
 * [psychopy](http://www.psychopy.org/) - An open-source application allowing you run a wide range of neuroscience, psychology and psychophysics experiments.
-* [pyclugen](https://clugen.github.io/pyclugen/) - A package for generating multidimensional clusters and data mainly but not limited to machine learning tasks.
+* [pyclugen](https://clugen.github.io/pyclugen/) - A package that generates multidimensional clusters for machine learning and adjacent tasks.
 * [pyrocko](https://pyrocko.org/) - A seismology toolkit for python.
 * [QuTIP](http://qutip.org/) - QuTiP is open-source software for simulating the dynamics of open quantum systems.
 * [radis](https://github.com/radis/radis) - A package for infrared molecular spectroscopy
